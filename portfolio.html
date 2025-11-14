@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/ico.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f6f8fa;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+header .header-inner {
+    margin-bottom: 20px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 33px;
+}
+
+header h1 em {
+    font-style: normal;
+    color: #fff;
+}
+
+header .gloria {
+    color: #fff;
+    position: absolute;
+    top: 0;
+    right: 5px;
+    text-shadow: 0 0.5px 0.5px #0052cc;
+    font-weight: bold;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.nav_links{
+    background: #000;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav_links a{
+    text-decoration: none;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.nav_links a:hover{
+    color: #0052cc;
+}
+
+#select-language {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 100px;
+    right: 20px;
+}
+
+#select-language option {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#select-language:hover{
+    color: #0052cc;
+}
+
+#select-language option:hover{
+    color: #0052cc;
+}
+
+.button-topo{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #0052cc;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 9999;
+    box-shadow: 0 5px 5px #000000;
+}
+
+.button-topo:hover {
+    background: #0046ae;
+}
+
+#button-topo{
+    color: #000000;
+    font-weight: bold;
+}
+            
+@media screen and (max-width: 377px) {
+    .nav_links{
+        font-size: 12px;
+    }
+
+    .nav_links a{
+        padding: 0 8px;
+    }
+}
+
+@media screen and (min-width: 378px) and (max-width: 499px) {
+    .nav_links{
+        font-size: 14px;
+    }
+
+    .nav_links a{
+        padding: 0 10px;
+    }
+}
+
+@media screen and (min-width: 500px) and (max-width: 651px) {
+    .nav_links{
+        font-size: 12px;
+    }
+}
+
+@media screen and (min-width: 652px) and (max-width: 710px) {
+    .nav_links{
+        font-size: 13px;
+    }
+}
+
+@media screen and (min-width: 711px) and (max-width: 860px) {
+    .nav_links{
+        font-size: 15px;
+    }
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 110%;
+    background-color: #000;
+    text-align: center;
+}
+
+.lightbox-image {
+    max-width: 80%;
+    max-height: 80%;
+    margin: auto;
+    display: block;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.profile-image:hover {
+    transform: scale(1.1);
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.personal-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.personal-info i{
+    font-size: 35px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.personal-info i:hover{
+    color: #000;
+    transform: translateY(-5px);
+}
+
+em{
+    color: #0052cc;
+}
+
+.info-box {
+    margin-right: 0;
+    text-align: center;
+}
+
+.info-label {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+a{
+    text-decoration: none;
+    color: #0052cc;
+    transition: transform 0.3s ease-in-out;
+}
+
+#email{
+    color: #FF5733;
+}
+
+#email:hover{
+    color: #c54528;
+}
+
+#linke:hover{
+    color: #0247af;
+}
+
+#git{
+    color: #333333;
+}
+
+#git:hover{
+    color: #000;
+}
+
+#yout{
+    color: #ff0000;
+}
+
+#yout:hover{
+    color: #dc0707;
+}
+
+#hack{
+    color: #1ba94c;
+}
+
+#hack:hover{
+    color: rgb(25, 162, 73);
+}
+
+a:hover{
+    color: #0247af;
+}
+
+.info-text {
+    font-size: 18px;
+    color: #333;
+}
+
+.tecnologias {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.tecnologias h2{
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.tecnologias {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.tecnologias h2 {
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.tecnologias p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.tecnologias-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tecnologias-lista li {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.393);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #586069;
+}
+
+.tecnologias-lista li:hover {
+    transform: scale(1.1);
+    color: #000;
+}
+
+.technology-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+
+.projetos-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            border-radius: 5px;
+            font-size: 18px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            z-index: 9999;
+            box-shadow: 0 5px 5px #000000;
+        }
+
+        .projetos-link:hover {
+            background-color: #0056b3;
+            color: #000;
+        }
+
+        .mais-projetos{
+            background-color: #007bff;
+            color: #fff;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            z-index: 9999;
+            box-shadow: 0 5px 5px #000000;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .mais-projetos:hover {
+            background-color: #0056b3;
+        }
+
+        .titulo-mais-projetos{
+            color: #fff;
+            padding: 10px 20px;
+            margin: 0;
+        }
+        
+        .titulo-mais-projetos:hover{
+            color: #000;
+        }
+
+.titulo{
+    font-size: 16px;
+    color: #0052cc;
+    font-weight: bold;
+    margin: 15px 0;
+    padding: 0 15px 0 0;
+}
+
+.titulo:hover{
+    color: #000;
+}
+
+.titulo-mais{
+    font-size: 18px;
+    color: #334;
+    font-weight: bold;
+    margin: 3px 0;
+    text-transform: uppercase;
+}
+
+.titulo-mais:hover{
+    color: #000;
+}
+
+.idiomas {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.idiomas h2{
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.idiomas {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.idiomas h2, .projetos h2 {
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.idiomas p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.idiomas-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    
+}
+
+.idiomas-lista li {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.393);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #586069;
+}
+
+.idiomas-lista li:hover {
+    transform: scale(1.1);
+    color: #000;
+}
+
+.idiomas-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+.idiomas-icon:hover {
+    transform: scale(1.4);
+}
+
+@media screen and (max-width: 768px) {
+    .tecnologias-lista li {
+        width: 60%;
+    }
+
+    .technology-icon {
+        width: 40%;
+        height: auto;
+        margin-bottom: 5px;
+    }
+
+    .tecnologias-lista li:hover {
+        transform: scale(1.08);
+        color: #000;
+    }
+
+    .idiomas-lista li {
+        width: 60%;
+    }
+
+    .idiomas-icon {
+        width: 40%;
+        height: auto;
+        margin-bottom: 5px;
+    }
+
+    .idiomas-icon:hover {
+        transform: scale(1.1);
+    }
+
+    .idiomas-lista li:hover {
+        transform: scale(1.08);
+        color: #000;
+    }
+
+    .educacao h2{
+        padding-left: 20px;
+    }
+
+    li {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .educacao-link {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .instituicao,
+    .ano {
+        font-size: 12px;
+        padding: 3px;
+    }
+
+    .ano {
+        margin-left: 0;
+    }
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: #586069;
+}
+
+.stat-value {
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.educacao {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.educacao h2 {
+    text-transform: uppercase;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+ul{
+    padding: 0;
+}
+
+li {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.393);
+    transition: transform 0.2s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.button-mais-pj{
+    text-decoration: none;
+    color: #fff;
+}
+
+.button-mais-pj:hover{
+    color: #000;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+.educacao-link {
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0052cc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.educacao-link:hover {
+    color: #000;
+}
+
+.instituicao,
+.ano{
+    font-size: 14px;
+    color: #333;
+    margin: 3px 0;
+}
+
+.ano {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.ano:hover{
+    color: #000;
+    font-size: 16px;
+}
+
+.readme {
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.readme h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.readme-content {
+    background-color: #fff;
+    border: 1px solid #d3d5d9;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.393);
+    border-radius: 6px;
+    padding: 20px;
+    white-space: pre-wrap;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a, p {
+    color: #fff;
+    text-decoration: none;
+    padding: 20px;
+}
+
+footer a:active{
+    color: #0052cc;
+}
+
+h2:hover{
+    color: #000;
+}
+
+@media screen and (max-width: 615px) {
+    header {
+        text-align: center;
+        background: #000;
+    }
+
+    header img{
+        margin-right: 0;
+    }
+    
+    .header-inner {
+        flex-direction: column;
+    }
+    
+    .profile-image {
+        margin-bottom: 10px;
+    }
+
+    .nav_links{
+        display: none;
+    }
+
+    .localizacao, h1{
+        display: none;
+    }
+
+    .readme-content{
+        font-size: 14px;
+    }
+
+    footer{
+        background: #000;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .readme-content{
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .readme-content {
+        white-space: normal;
+    }
+}
+
+@media screen and (min-width: 600px) {
+    h3{
+        display: none;
+    }
+}
+
+li{
+    cursor: pointer;
+}
+</style>
+
+    <header id="top">
+        <div class="header-inner">
+            <img src="img/perfil.jpg" alt="foto-perfil" class="profile-image" id="profile-image">
+            <h1><em>Vicenzo</em></h1>
+        </div>
+        <p class="gloria" id="gloria">&#8224; Glória a Deus!</p>
+        <select id="select-language" onchange="changeLanguage()">
+            <option value="pt-BR">Português</option>
+            <option value="en-US">Inglês</option>
+        </select>
+    </header>
+
+    <div id="lightbox" class="lightbox">
+        <img src="https://vinicius-ps.vercel.app/img/perfil.png" alt="foto-perfil" class="lightbox-image" id="lightbox-image">
+        <span class="close-button" id="close-button">&times;</span>
+    </div>
+
+    <div>
+        <nav class="nav_links" id="nav-links">
+            <a href="#contato">Contato</a>
+            <a href="#info-pessoal">Informações</a>
+            <a href="#tecnologia">Tecnologias</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#idiomas">Idiomas</a>
+            
+        </nav>
+    </div>
+
+    <div>
+        <a class="button-topo" href="#top"><i id="button-topo" class="fas fa-chevron-up"></i></a>
+    </div>
+
+    <div class="container" id="contato"><br>
+        <section class="personal-info">
+            <div class="info-box localizacao">
+                <span class="info-label">Localização:</span>
+                <span class="info-text"><a href="https://maps.app.goo.gl/CxmufDQ7vcEHHAgE9" target="_blank">Paraná - Brasil</a></span>
+            </div>
+            <div class="info-box">
+                <span class="info-label"><a href="mailto:x" target="_blank"><i id="email" class="fas fa-envelope"></i></a></span>
+            </div>
+            <div class="info-box">
+                <span class="info-label"><a href="https://br.linkedin.com/in/vicenzo-escher-846862378?trk=people-guest_people_search-card" target="_blank"><i id="linke" class="fab fa-linkedin"></i></a></span>
+            </div>
+            <div class="info-box">
+                <span class="info-label"><a href="https://github.com/perebasss" target="_blank"><i id="git" class="fab fa-github"></i></a></span>
+            </div>
+            <div class="info-box">
+                <span class="info-label"><a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank"><i id="yout" class="fab fa-youtube"></i></a></span>
+            </div>
+        </section>
+
+        <section class="readme" id="info-pessoal"><br>
+            <h2>README.md</h2>
+            <pre class="readme-content">
+                <h3>Vinícius Pelizzari da Silva<br></h3>
+                ## Sobre Mim<br>
+                <em>ALUNO</em> e <em>DESENVOLVEDOR JAVA AMADOR</em> com experiência em projetos
+                web e uma paixão por tecnologia. Cursando<em> ANÁLISE E DESENVOLVIMENTO
+                DE SISTEMAS.</em> Busco especializar-me
+                e evoluir a cada dia com a finalidade de prestar o melhor
+                serviço e apoio à comunidade Tech.<br><br>
+                <!--- 2023 - Suporte -> <a href="https://rjsoftware.com.br" target="_blank">RJ Software</a><br>
+                - 2023 - Administrativo -> <a href="https://www.bing.com/maps?osid=78c40c52-6ccf-4106-886b-d349a6f18339&cp=-25.489356~-53.610823&lvl=16&v=2&sV=2&form=S00027" target="_blank">MedCap</a><br>
+                - 2022 - Almoxarifado -> <a href="https://indekes.com.br/"  target="_blank">Cozinhas Indekes</a>-->
+            </pre>
+        </section>
+
+        <section class="tecnologias" id="tecnologia"><br>
+            <h2>Tecnologias</h2>
+            <ul class="tecnologias-lista">
+                <li>
+                    <img src="img/java.png" alt="Java Logo" class="technology-icon">
+                    Java
+                </li>
+                <li>
+                    <img src="img/spring.png" alt="Spring Boot Logo" class="technology-icon">
+                    Spring
+                </li>
+                <li>
+                    <img src="img/git.png" alt="Git Logo" class="technology-icon">
+                    Git
+                </li>
+                <li>
+                    <img src="img/postgresql.png" alt="PostgreSQL Logo" class="technology-icon">
+                    PostgreSQL
+                </li>
+                <li>
+                    <img src="img/mysql.png" alt="MySQL Logo" class="technology-icon">
+                    MySQL
+                </li>
+                <li>
+                    <img src="img/postman.png" alt="Postman Logo" class="technology-icon">
+                    Postman
+                </li>
+                <li>
+                    <img src="img/html.png" alt="HTML Logo" class="technology-icon">
+                    HTML
+                </li>
+                <li>
+                    <img src="img/css.png" alt="CSS Logo" class="technology-icon">
+                    CSS
+                </li>
+                <li>
+                    <img src="img/intellij.png" alt="Intellij Logo" class="technology-icon">
+                    Intellij
+                </li>
+            </ul>
+        </section>
+
+        <section id="projetos" class="projetos"><br>
+            <h2>Projetos</h2>
+            <ul>
+                <!--<li>
+                    <a href="https://github.com/ViniciusPelizzari/people-data" class="projetos-link" target="_blank">Acessar</a>
+                    <p class="titulo">API - CRUD de dados pessoais</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li>
+                    <a href="https://github.com/ViniciusPelizzari/automacao-relatorios" class="projetos-link" target="_blank">Acessar</a>
+                    <p class="titulo">Automação de relatório empresarial</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li>
+                    <a href="https://github.com/ViniciusPelizzari/intensivo_java" class="projetos-link" target="_blank">Acessar</a>
+                    <p class="titulo">API - Lista de games</p>
+                    <p class="ano">2023</p>
+                </li>-->
+                <li onclick="window.open('https://github.com/ViniciusPelizzari/people-data', '_blank')">
+                    <p class="titulo">API - CRUD de dados pessoais</p>
+                    <p class="ano">2024</p>
+                </li>
+                <li onclick="window.open('https://github.com/ViniciusPelizzari/automacao-relatorios', '_blank')">
+                    <p class="titulo">Automação de relatório empresarial</p>
+                    <p class="ano">2024</p>
+                </li>
+                <li onclick="window.open('https://github.com/ViniciusPelizzari/intensivo_java', '_blank')">
+                    <p class="titulo">API - Lista de games</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li class="mais-projetos" onclick="window.open('https://github.com/ViniciusPelizzari?tab=repositories', '_blank')">
+                    <p class="titulo-mais-projetos"><strong>Mais projetos</strong></p>
+                    <p class="ano"></p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="idiomas" id="idiomas"><br>
+            <h2>Idiomas</h2>
+            <ul class="idiomas-lista">
+                <li>
+                    <img src="img/brasil.png" alt="Java Logo" class="idiomas-icon">
+                    Português - Nativo
+                </li>
+                <li>
+                    <img src="img/estados-unidos.png" alt="Spring Boot Logo" class="idiomas-icon">
+                    Inglês - avançado
+                </li>
+            </ul>
+        </section>
+
+        <section id="educacao" class="educacao"><br>
+            <!--<h2>Educação</h2>
+            <ul>
+                <li>
+                    <a href="#" class="educacao-link" target="_blank">Direito Digital e Proteção de Dados</a>
+                    <p class="instituicao">Gran Faculdade</p>
+                    <p class="ano">Atual</p>
+                </li>
+                <li>
+                    <a href="#" class="educacao-link" target="_blank">Segurança da Informação</a>
+                    <p class="instituicao">Gran Faculdade</p>
+                    <p class="ano">Atual</p>
+                </li>
+                <li>
+                    <a href="#" class="educacao-link" target="_blank">Docência do Ensino da Matemática e da Física</a>
+                    <p class="instituicao">Faculdade São Luis</p>
+                    <p class="ano">2025</p>
+                </li>
+                <li>
+                    <a href="#" class="educacao-link" target="_blank">Licenciatura em Matemática</a>
+                    <p class="instituicao">Unopar</p>
+                    <p class="ano">2021 - Atual</p>
+                </li>
+                <li>
+                    <a href="img/tads.jpg" class="educacao-link" target="_blank">Tecnologia em Análise e Desenvolvimento de Sistemas</a>
+                    <p class="instituicao">Unopar</p>
+                    <p class="ano">2021 - 2022</p>
+                </li>
+                <li>
+                    <a href="img/especialista-back-end-java.pdf" class="educacao-link" target="_blank">Especialista Back-end Java</a>
+                    <p class="instituicao">EBAC (Escola Britânica de artes criativas e tecnologia)</p>
+                    <p class="ano">2024</p>
+                </li>
+                <li>
+                    <a href="img/Formação ONE T5.pdf" class="educacao-link" target="_blank">Formação Back-end Java</a>
+                    <p class="instituicao">Alura + Oracle - Programa ONE</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li>
+                    <a href="img/Formação Java e Spring Boot.pdf" class="educacao-link" target="_blank">Formação Java e Spring Boot</a>
+                    <p class="instituicao">Alura + Oracle - Programa ONE</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li>
+                    <a href="img/java-oo.jpg" class="educacao-link" target="_blank">Formação Java Orientação a Objetos</a>
+                    <p class="instituicao">Alura + Oracle - Programa ONE</p>
+                    <p class="ano">2023</p>
+                </li>
+                <li>
+                    <a href="img/introdução à programação.jpg" class="educacao-link" target="_blank">Formação introdução a programação</a>
+                    <p class="instituicao">EBAC (Escola Britânica de artes criativas e tecnologia)</p>
+                    <p class="ano">2022 - 2023</p>
+                </li>
+                <li>
+                    <a href="https://api.whatsapp.com/send?phone=5545998620300" class="educacao-link">Mais cursos disponíveis</a>
+                    <p class="instituicao"> </p>
+                    <p class="ano"> </p>
+                </li>
+            </ul>-->
+        </section>
+    </div>
+
+    <footer>
+        <a href="http://www.vpelizzarisilva.com.br">&copy; Todos os direitos reservados</a>
+    </footer>
+    </div>
+
+    <script>
+        const profileImage = document.getElementById('profile-image');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const closeButton = document.getElementById('close-button');
+
+        profileImage.addEventListener('click', () => {
+            lightbox.style.display = 'block';
+            lightboxImage.src = profileImage.src;
+        });
+
+        closeButton.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        function changeLanguage() {
+            var select = document.getElementById("select-language");
+            var selectedLanguage = select.value;
+
+            var navLinks = document.getElementById("nav-links").getElementsByTagName("a");
+            var gloriaParagraph = document.getElementById("gloria");
+            var localizacaoDiv = document.querySelector('.info-box.localizacao');
+            var infoTextLabel = localizacaoDiv.querySelector('.info-label');
+            var infoTextLink = localizacaoDiv.querySelector('.info-text a');
+            var readmeContent = document.querySelector('.readme-content');
+            var tecnologiasSection = document.getElementById("tecnologia");
+            var projetosSection = document.getElementById("projetos");
+            var projetosLista = projetosSection.querySelector("ul");
+            var idiomasSection = document.getElementById("idiomas");
+            var idiomasLista = idiomasSection.querySelector(".idiomas-lista");
+            var educacaoSection = document.getElementById("educacao");
+            var educacaoLista = educacaoSection.querySelector("ul");
+            var footer = document.querySelector("footer");
+            var select = document.getElementById("select-language");
+            var selectedLanguage = select.value;
+            var options = select.getElementsByTagName('option');
+
+            if (selectedLanguage === 'pt-BR') {
+                navLinks[0].innerText = 'Contato';
+                navLinks[1].innerText = 'Informações';
+                navLinks[2].innerText = 'Tecnologias';
+                navLinks[3].innerText = 'Projetos';
+                navLinks[4].innerText = 'Idiomas';
+                navLinks[5].innerText = 'Educação';
+                gloriaParagraph.innerText = '† Glória a Deus!';
+                infoTextLabel.innerText = 'Localização:';
+                infoTextLink.innerText = 'Paraná - Brasil';
+                readmeContent.innerHTML = `
+                <h3>Vinícius Pelizzari da Silva<br></h3>
+                ## Sobre Mim<br>
+                <!--<em>DESENVOLVEDOR JAVA</em> com experiência em projetos web e uma paixão 
+                por tecnologia. Formado em <em>ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</em> 
+                pela Unopar, busco especializar-me e evoluir a cada dia com a finalidade
+                de prestar o melhor serviço e apoio à comunidade Tech.<br><br>
+                
+                `;
+                tecnologiasSection.querySelector("h2").innerText = 'Tecnologias';
+                projetosSection.querySelector("h2").innerText = 'Projetos';
+                var projetosItens = projetosLista.querySelectorAll("li");
+                projetosItens[0].innerHTML = '<p class="titulo">API - CRUD de dados pessoais</p><p class="ano">2023</p>';
+                projetosItens[1].innerHTML = '<p class="titulo">Automação de relatório empresarial</p><p class="ano">2023</p>';
+                projetosItens[2].innerHTML = '<p class="titulo">API - Lista de games</p><p class="ano">2023</p>';
+                projetosItens[3].innerHTML = '<p class="titulo-mais-projetos"><strong>Mais projetos</strong></p>';
+                idiomasSection.querySelector("h2").innerText = 'Idiomas';
+                var idiomasItens = idiomasLista.querySelectorAll("li");
+                idiomasItens[0].innerHTML = '<img src="img/brasil.png" alt="Brazil Flag" class="idiomas-icon"> Português - Nativo';
+                idiomasItens[1].innerHTML = '<img src="img/estados-unidos.png" alt="USA Flag" class="idiomas-icon"> Inglês - Básico > Intermediário';
+                educacaoSection.querySelector("h2").innerText = 'Educação';
+                var educacaoItens = educacaoLista.querySelectorAll("li");
+                educacaoItens[0].innerHTML = '<a href="img/tads.jpg" class="educacao-link" target="_blank">Tecnologia em Análise e Desenvolvimento de Sistemas</a><p class="instituicao">Unopar</p><p class="ano">2021 - 2022</p>';
+                educacaoItens[1].innerHTML = '<a href="#" class="educacao-link">Especialista Back-end Java</a><p class="instituicao">EBAC (Escola Britânica de artes criativas e tecnologia)</p><p class="ano">Cursando</p>';
+                educacaoItens[2].innerHTML = '<a href="img/Formação ONE T5.pdf" class="educacao-link" target="_blank">Formação Back-end Java</a><p class="instituicao">Alura + Oracle - Programa ONE</p><p class="ano">2023</p>';
+                educacaoItens[3].innerHTML = '<a href="img/Formação Java e Spring Boot.pdf" class="educacao-link" target="_blank">Formação Java e Spring Boot</a><p class="instituicao">Alura + Oracle - Programa ONE</p><p class="ano">2023</p>';
+                educacaoItens[4].innerHTML = '<a href="img/java-oo.jpg" class="educacao-link" target="_blank">Formação Java Orientação a Objetos</a><p class="instituicao">Alura + Oracle - Programa ONE</p><p class="ano">2023</p>';
+                educacaoItens[5].innerHTML = '<a href="img/introdução à programação.jpg" class="educacao-link" target="_blank">Formação introdução a programação</a><p class="instituicao">EBAC (Escola Britânica de artes criativas e tecnologia)</p><p class="ano">2022 - 2023</p>';
+                educacaoItens[6].innerHTML = '<a href="https://api.whatsapp.com/send?phone=5545998620300" class="educacao-link">Mais cursos disponíveis</a><p class="instituicao"> </p><p class="ano"> </p>';
+                footer.innerHTML = '<a href="http://www.vpelizzarisilva.com.br">&copy; Todos os direitos reservados</a>';
+                options[0].innerText = 'Português';
+                options[1].innerText = 'Inglês';
+            } else if (selectedLanguage === 'en-US') {
+                // Alterar os textos dos links para inglês
+                navLinks[0].innerText = 'Contact';
+                navLinks[1].innerText = 'Information';
+                navLinks[2].innerText = 'Technologies';
+                navLinks[3].innerText = 'Projects';
+                navLinks[4].innerText = 'Languages';
+               // navLinks[5].innerText = 'Education';
+                gloriaParagraph.innerText = '† Glory to God!';
+                infoTextLabel.innerText = 'Location:';
+                infoTextLink.innerText = 'Paraná - Brazil';
+                readmeContent.innerHTML = `
+                <h3>Vinícius Pelizzari da Silva<br></h3>
+                ## About Me<br>
+                <em>JAVA DEVELOPER</em> with experience in web projects and a passion
+                by technology. Graduated in <em>SYSTEMS ANALYSIS AND DEVELOPMENT</em>
+                by Unopar, I seek to specialize and evolve every day with the aim
+                to provide the best service and support to the Tech community.<br><br>
+                
+                
+                `;
+                tecnologiasSection.querySelector("h2").innerText = 'Technologies';
+                projetosSection.querySelector("h2").innerText = 'Projects';
+                var projetosItens = projetosLista.querySelectorAll("li");
+                projetosItens[0].innerHTML = '<p class="titulo">API - Personal data CRUD</p><p class="ano">2023</p>';
+                projetosItens[1].innerHTML = '<p class="titulo">Business report automation</p><p class="ano">2023</p>';
+                projetosItens[2].innerHTML = '<p class="titulo">API - Games list</p><p class="ano">2023</p>';
+                projetosItens[3].innerHTML = '<p class="titulo-mais-projetos"><strong>More projects</strong></p>';
+                idiomasSection.querySelector("h2").innerText = 'Languages';
+                var idiomasItens = idiomasLista.querySelectorAll("li");
+                idiomasItens[0].innerHTML = '<img src="img/brasil.png" alt="Brazil Flag" class="idiomas-icon"> Portuguese - Native';
+                idiomasItens[1].innerHTML = '<img src="img/estados-unidos.png" alt="USA Flag" class="idiomas-icon"> English - Basic > Intermediate';
+                educacaoSection.querySelector("h2").innerText = 'Education';
+                var educacaoItens = educacaoLista.querySelectorAll("li");
+                educacaoItens[0].innerHTML = '<a href="img/tads.jpg" class="educacao-link" target="_blank">Technology in Analysis and Systems Development</a><p class="instituicao">Unopar</p><p class="ano">2021 - 2022</p>';
+                educacaoItens[1].innerHTML = '<a href="#" class="educacao-link">Specialist Back-end Java</a><p class="instituicao">EBAC (British School of Creative Arts and Technology)</p><p class="ano">Ongoing</p>';
+                educacaoItens[2].innerHTML = '<a href="img/Formação ONE T5.pdf" class="educacao-link" target="_blank">Java Back-end Training</a><p class="instituicao">Alura + Oracle - ONE Program</p><p class="ano">2023</p>';
+                educacaoItens[3].innerHTML = '<a href="img/Formação Java e Spring Boot.pdf" class="educacao-link" target="_blank">Java and Spring Boot Training</a><p class="instituicao">Alura + Oracle - ONE Program</p><p class="ano">2023</p>';
+                educacaoItens[4].innerHTML = '<a href="img/java-oo.jpg" class="educacao-link" target="_blank">Java Object-Oriented Programming Training</a><p class="instituicao">Alura + Oracle - ONE Program</p><p class="ano">2023</p>';
+                educacaoItens[5].innerHTML = '<a href="img/introdução à programação.jpg" class="educacao-link" target="_blank">Introduction to Programming Training</a><p class="instituicao">EBAC (British School of Creative Arts and Technology)</p><p class="ano">2022 - 2023</p>';
+                educacaoItens[6].innerHTML = '<a href="https://api.whatsapp.com/send?phone=5545998620300" class="educacao-link">More courses available</a><p class="instituicao"> </p><p class="ano"> </p>';
+                footer.innerHTML = '<a href="http://www.vpelizzarisilva.com.br">&copy; All rights reserved</a>';
+                options[0].innerText = 'Portuguese';
+                options[1].innerText = 'English';
+            }
+        }
+
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 's' && (navigator.platform.match("Mac") ? e.metaKey : e.ctrlKey)) {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>
